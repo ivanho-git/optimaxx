@@ -1,0 +1,3 @@
+# optimax.benchmark
+
+::: optimax.benchmark

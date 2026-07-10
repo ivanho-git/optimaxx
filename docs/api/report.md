@@ -1,0 +1,3 @@
+# optimax.report
+
+::: optimax.report

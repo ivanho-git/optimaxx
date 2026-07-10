@@ -1,0 +1,57 @@
+site_name: Optimax Documentation
+site_url: https://optimax-ai.github.io/optimax
+site_author: Optimax Contributors
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [optimax]
+          options:
+            docstring_style: google
+
+nav:
+  - Home: index.md
+  - Quick Start: quickstart.md
+  - User Guide:
+      - Analysis: guides/analysis.md
+      - Profiling: guides/profiling.md
+      - Optimization: guides/optimization.md
+      - Benchmarking: guides/benchmarking.md
+      - Reporting: guides/reporting.md
+  - API Reference:
+      - optimax: api/optimax.md
+      - Hardware: api/hardware.md
+      - Analyzer: api/analyzer.md
+      - Profiler: api/profiler.md
+      - Optimizer: api/optimizer.md
+      - Benchmark: api/benchmark.md
+      - Report: api/report.md
+  - Developer Guide:
+      - Architecture: guides/architecture.md
+      - Contributing: guides/contributing.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - admonition
+  - toc:
+      permalink: true
+
+extra:
+  version:
+    provider: mike
+
+repo_url: https://github.com/optimax-ai/optimax
+repo_name: optimax

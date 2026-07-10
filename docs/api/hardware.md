@@ -1,0 +1,3 @@
+# optimax.hardware
+
+::: optimax.hardware
