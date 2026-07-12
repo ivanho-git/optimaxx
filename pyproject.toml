@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "optimaxx"
-version = "0.1.0"
+version = "1.0.0"
 description = "An intelligent AI model optimization framework for PyTorch."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 requires-python = ">=3.9"
 authors = [
-    {name = "Ibhan Mukherjee", email = "your@email.com"},
+    {name = "Ibhan Mukherjee", email = "ibhaanm29@email.com"},
 ]
 keywords = [
   "pytorch",
@@ -60,6 +60,7 @@ dev = [
   "ruff>=0.1.0",
   "black>=23.7.0",
   "pre-commit>=3.3.0",
+  "torchvision>=0.15.0",
 ]
 docs = [
   "mkdocs>=1.5.0",
@@ -73,14 +74,15 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/optimax-ai/optimax"
-Documentation = "https://optimax-ai.github.io/optimax"
-Repository = "https://github.com/optimax-ai/optimax"
-Issues = "https://github.com/optimax-ai/optimax/issues"
-Changelog = "https://github.com/optimax-ai/optimax/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/ivanho-git/optimaxx"
+Documentation = "https://ivanho-git.github.io/optimaxx"
+Repository = "https://github.com/ivanho-git/optimaxx"
+Issues = "https://github.com/ivanho-git/optimaxx/issues"
+Changelog = "https://github.com/ivanho-git/optimaxx/blob/main/CHANGELOG.md"
 
 [project.scripts]
 optimax = "optimax.cli.main:app"
+optimaxx = "optimax.cli.main:app"
 
 [tool.hatch.build.targets.wheel]
 packages = ["optimax"]

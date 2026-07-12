@@ -13,7 +13,7 @@ class TestCLI:
     def test_doctor(self) -> None:
         result = runner.invoke(app, ["doctor"])
         assert result.exit_code == 0
-        assert "Optimax Environment Diagnostics" in result.output
+        assert "Optimaxx Environment Diagnostics" in result.output
 
     def test_analyze_missing_file(self) -> None:
         result = runner.invoke(app, ["analyze", "nonexistent.pt"])
@@ -34,7 +34,7 @@ class TestCLI:
     def test_help(self) -> None:
         result = runner.invoke(app, ["--help"])
         assert result.exit_code == 0
-        assert "Optimax" in result.output
+        assert "Optimaxx" in result.output
 
     def test_analyze_help(self) -> None:
         result = runner.invoke(app, ["analyze", "--help"])
