@@ -31,7 +31,7 @@ jobs:
       - name: Run tests
         run: pytest -m "not slow and not benchmark" --cov=optimax --cov-report=xml --cov-fail-under=90
       - name: Upload coverage
-        uses: codecov/codecov-action@v3
+        uses: codecov/codecov-action@v7
         with:
           files: ./coverage.xml
           fail_ci_if_error: false
